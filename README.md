@@ -1,9 +1,22 @@
-### Hi there I'm Steverst1 👋
+# Hi there, I'm Mehdi Taher 👋
 
-- 🔭 I’m currently working on web developement.
-- 🌱 I’m currently learning new Technologies Frameworks, Libraries.
-- 👯 I’m looking to collaborate on creating website!
-- 🤔 I’m looking for help with design.
-- 💬 Ask me about PHP, JavaScript.
-- 📫 How to reach me:
-🐦 [twitter](https://twitter.com/steverst1) **|** 📷 [instagram](https://instagram.com/steverst1)
+### ERP Specialist | Enterprise Resource Planning
+
+📍 Kenitra, Morocco
+
+Building around **ERP integration, developer tools, automation, and AI**.
+
+- 🔭 Currently working on ERP solutions, integrations, and developer tools.
+- 🌱 Exploring AI, automation, modern technologies, and emerging frameworks.
+- 👯 Open to collaborating on ERP projects, integrations, and innovative software solutions.
+- 🤖 Interested in connecting ERP systems with AI agents and intelligent automation.
+- 💬 Ask me about ERP, Business Central, AL development, APIs, system integration, and automation.
+- 🛠️ Passionate about building tools that simplify complex business processes.
+
+### 🤝 Let's Connect
+
+- LinkedIn: [Mehdi Taher](https://www.linkedin.com/in/mehdi-taher/)
+
+---
+
+*"Building systems, connecting ideas, and turning complexity into simplicity."*
